@@ -1,0 +1,24 @@
+video.custom-video::-webkit-media-controls-panel {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  border-radius: 16px;
+}
+
+/* ❌ REMOVE invert */
+video.custom-video::-webkit-media-controls-play-button,
+video.custom-video::-webkit-media-controls-volume-slider,
+video.custom-video::-webkit-media-controls-timeline {
+  filter: none;
+}
+
+/* Text visibility fix */
+video.custom-video::-webkit-media-controls-current-time-display,
+video.custom-video::-webkit-media-controls-time-remaining-display {
+  color: white;
+  font-size: 12px;
+}
+
+/* Progress bar */
+video.custom-video::-webkit-media-controls-timeline {
+  height: 4px;
+  border-radius: 10px;
+}
